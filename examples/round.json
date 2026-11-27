@@ -1,0 +1,12 @@
+{
+  "teams": ["Alder", "Beacon", "Cedar", "Dune"],
+  "fixtures": [
+    {"id": "F01", "week": 1, "home": "Alder", "away": "Beacon", "venue": "North"},
+    {"id": "F02", "week": 1, "home": "Cedar", "away": "Dune", "venue": "South"},
+    {"id": "F03", "week": 2, "home": "Beacon", "away": "Cedar", "venue": "East"},
+    {"id": "F04", "week": 2, "home": "Dune", "away": "Alder", "venue": "West"},
+    {"id": "F05", "week": 3, "home": "Alder", "away": "Cedar", "venue": "North"},
+    {"id": "F06", "week": 3, "home": "Beacon", "away": "Dune", "venue": "East"}
+  ],
+  "closures": [{"venue": "North", "week": 3}]
+}
